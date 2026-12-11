@@ -6,9 +6,7 @@ Autor: Francisco Pérez
 
 Asignatura: CCY0010 Soluciones Cloud
 
-Prefijo de recursos: pewma-fp-
-
-Arquitectura
+Prefijo de recursos: pewma-fp
 
 Recursos creados
 
