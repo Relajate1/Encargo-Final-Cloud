@@ -19,3 +19,8 @@ Datos: pewma-fp-db (RDS PostgreSQL Multi-AZ, contraseña en Secrets Manager), pe
 Almacenamiento: pewma-fp-arcade (S3 privado y con versionado, contiene el juego)
 
 Cómputo: pewma-fp-lt (plantilla de lanzamiento), pewma-fp-alb, pewma-fp-tg, pewma-fp-asg (mínimo 2, máximo 4, Target Tracking de CPU al 50 %; instancias pewma-fp-arcade)
+
+
+enlace para presentacion 
+
+https://canva.link/dpdu58h6tk9vg44
